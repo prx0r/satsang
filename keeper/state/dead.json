@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:37:41Z",
+ "updated": "2026-11-29T08:45:35Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
