@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:22:16Z",
+ "updated": "2026-11-30T14:31:57Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
@@ -236,6 +236,7 @@
   "zv0qgP4hQkw"
  ],
  "urls": [
+  "https://boudhanath.gov.np/en/pages/100/32859255/",
   "https://bswa.org/location/dhammaloka-buddhist-centre/",
   "https://bswa.org/location/dhammasara-nuns-monastery/",
   "https://bswa.org/location/jhana-grove-meditation-retreat-centre/",
