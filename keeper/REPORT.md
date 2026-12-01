@@ -1,8 +1,8 @@
 # Keeper report
 
-Updated 2026-12-01T11:48:06Z for https://tantrafiles.xyz. State branch: `keeper-state`. Agents: see keeper/AGENTS.md.
+Updated 2026-12-01T22:04:11Z for https://tantrafiles.xyz. State branch: `keeper-state`. Agents: see keeper/AGENTS.md.
 
-**Open findings:** 385 (error 153, warn 5, info 227). **Uptime (30 d):** 100%. **Down now:** nothing.
+**Open findings:** 383 (error 153, warn 3, info 227). **Uptime (30 d):** 100%. **Down now:** nothing.
 **Dead:** 115 clips (115 videos), 37 external URLs. **Re-verify queue:** 499.
 
 ## By check
@@ -10,45 +10,45 @@ Updated 2026-12-01T11:48:06Z for https://tantrafiles.xyz. State branch: `keeper-
 | check | open | error | warn | info | last run | checked |
 |---|---:|---:|---:|---:|---|---:|
 | bundle | 0 | 0 | 0 | 0 | 2026-11-29T13:37:25Z | 2 |
-| integrity | 6 | 0 | 0 | 6 | 2026-11-30T14:23:32Z | 2849 |
-| jsonld | 0 | 0 | 0 | 0 | 2026-11-30T14:23:35Z | 45 |
-| leaks | 0 | 0 | 0 | 0 | 2026-11-30T14:23:41Z | 1228 |
-| linkrot | 42 | 37 | 5 | 0 | 2026-11-30T14:25:23Z | 700 / 2090 |
-| links | 1 | 1 | 0 | 0 | 2026-11-30T14:25:34Z | 500 / 1060 |
-| oembed | 115 | 115 | 0 | 0 | 2026-11-30T14:31:56Z | 2500 / 9777 |
+| integrity | 6 | 0 | 0 | 6 | 2026-12-01T21:55:32Z | 2849 |
+| jsonld | 0 | 0 | 0 | 0 | 2026-12-01T21:55:35Z | 45 |
+| leaks | 0 | 0 | 0 | 0 | 2026-12-01T21:55:41Z | 1228 |
+| linkrot | 40 | 37 | 3 | 0 | 2026-12-01T21:57:33Z | 700 / 2090 |
+| links | 1 | 1 | 0 | 0 | 2026-12-01T21:57:47Z | 500 / 609 |
+| oembed | 115 | 115 | 0 | 0 | 2026-12-01T22:04:10Z | 2500 / 9777 |
 | perf | 0 | 0 | 0 | 0 | 2026-11-29T13:37:39Z | 5 |
-| provenance | 221 | 0 | 0 | 221 | 2026-11-30T14:31:56Z | 2490 |
-| robots | 0 | 0 | 0 | 0 | 2026-11-30T14:31:57Z | 18 |
+| provenance | 221 | 0 | 0 | 221 | 2026-12-01T22:04:10Z | 2490 |
+| robots | 0 | 0 | 0 | 0 | 2026-12-01T22:04:11Z | 18 |
 | sitemap | 0 | 0 | 0 | 0 | 2026-12-01T11:48:05Z | 120 / 2264 |
 | uptime | 0 | 0 | 0 | 0 | 2026-12-01T11:48:06Z | 12 |
 
 ## Top problems
 
-- `935fe75cc296` **error** links: Internal link broken: HTTP 404 — https://tantrafiles.xyz/favicon.svg (43× in a row)
-- `c8df15076389` **error** linkrot: External link failing: UND_ERR_CONNECT_TIMEOUT: fetch failed — https://maisondelinspir.org/2024/04/2.1-retraites-et-journees-de-pleine-conscience.html (42× in a row)
-- `0036eb3fe38e` **error** linkrot: External link failing: UND_ERR_CONNECT_TIMEOUT: fetch failed — https://maisondelinspir.org/ (39× in a row)
-- `95eb0ca067c1` **error** linkrot: External link failing: EAI_AGAIN: fetch failed — https://namgyalmonastery.org (39× in a row)
-- `a6593c26e706` **error** linkrot: External link failing: EAI_AGAIN: fetch failed — https://namgyalmonastery.org/contact/ (39× in a row)
-- `e8f8fee79110` **error** linkrot: External link failing: HTTP 503 — https://publications.efeo.fr/en/livres/840_tantric-studies (39× in a row)
-- `63df07ee2310` **error** oembed: YouTube video is private or not embeddable — V-KnyhNmBB8 (37× in a row)
-- `658479fff7de` **error** oembed: YouTube video is private or not embeddable — LlPLpEpl-Wc (37× in a row)
-- `8dbee8f2fee1` **error** oembed: YouTube video is private or not embeddable — PJUVYlR9V6I (37× in a row)
-- `d40a378198fc` **error** oembed: YouTube video is private or not embeddable — V7zBzS1vRE4 (37× in a row)
-- `df0d2637603b` **error** oembed: YouTube video is private or not embeddable — OI0JS0ojrF8 (37× in a row)
-- `165f629b9ea5` **error** oembed: YouTube video is private or not embeddable — kffSFvuQ9Lg (36× in a row)
-- `16fdef44f3b8` **error** oembed: YouTube video is private or not embeddable — fEIC_tfDCIM (36× in a row)
-- `208405d68232` **error** oembed: YouTube video is private or not embeddable — dy2A8pfI6dg (36× in a row)
-- `23d2f206e938` **error** oembed: YouTube video is private or not embeddable — lIgt8-CygDs (36× in a row)
-- `3251c58a1b67` **error** oembed: YouTube video is private or not embeddable — boZnvNHqJBE (36× in a row)
-- `418ad364f4df` **error** oembed: YouTube video is private or not embeddable — jar-5yKZU9A (36× in a row)
-- `51e33a88fb9e` **error** oembed: YouTube video is private or not embeddable — acIxZR6DV6U (36× in a row)
-- `55514016e963` **error** oembed: YouTube video is private or not embeddable — iCgRb1rgdzA (36× in a row)
-- `5fb0b0c46648` **error** oembed: YouTube video is private or not embeddable — dqs8pGdp8EM (36× in a row)
-- `747e7c272b23` **error** oembed: YouTube video is private or not embeddable — dTQh9mqyrTM (36× in a row)
-- `7ce34e9a1813` **error** oembed: YouTube video is private or not embeddable — g3C8_cOKxXM (36× in a row)
-- `7d243ac50cd3` **error** linkrot: External link failing: ERR_TLS_CERT_ALTNAME_INVALID: fetch failed — https://www.abadiamontserrat.net/ (36× in a row)
-- `81da6e476e72` **error** oembed: YouTube video is private or not embeddable — _SNO8mZV8rc (36× in a row)
-- `827c5c3677cc` **error** oembed: YouTube video is private or not embeddable — gb6d26mdAEI (36× in a row)
+- `935fe75cc296` **error** links: Internal link broken: HTTP 404 — https://tantrafiles.xyz/favicon.svg (44× in a row)
+- `c8df15076389` **error** linkrot: External link failing: UND_ERR_CONNECT_TIMEOUT: fetch failed — https://maisondelinspir.org/2024/04/2.1-retraites-et-journees-de-pleine-conscience.html (43× in a row)
+- `0036eb3fe38e` **error** linkrot: External link failing: UND_ERR_CONNECT_TIMEOUT: fetch failed — https://maisondelinspir.org/ (40× in a row)
+- `95eb0ca067c1` **error** linkrot: External link failing: EAI_AGAIN: fetch failed — https://namgyalmonastery.org (40× in a row)
+- `a6593c26e706` **error** linkrot: External link failing: EAI_AGAIN: fetch failed — https://namgyalmonastery.org/contact/ (40× in a row)
+- `e8f8fee79110` **error** linkrot: External link failing: HTTP 503 — https://publications.efeo.fr/en/livres/840_tantric-studies (40× in a row)
+- `63df07ee2310` **error** oembed: YouTube video is private or not embeddable — V-KnyhNmBB8 (38× in a row)
+- `658479fff7de` **error** oembed: YouTube video is private or not embeddable — LlPLpEpl-Wc (38× in a row)
+- `8dbee8f2fee1` **error** oembed: YouTube video is private or not embeddable — PJUVYlR9V6I (38× in a row)
+- `d40a378198fc` **error** oembed: YouTube video is private or not embeddable — V7zBzS1vRE4 (38× in a row)
+- `df0d2637603b` **error** oembed: YouTube video is private or not embeddable — OI0JS0ojrF8 (38× in a row)
+- `165f629b9ea5` **error** oembed: YouTube video is private or not embeddable — kffSFvuQ9Lg (37× in a row)
+- `16fdef44f3b8` **error** oembed: YouTube video is private or not embeddable — fEIC_tfDCIM (37× in a row)
+- `208405d68232` **error** oembed: YouTube video is private or not embeddable — dy2A8pfI6dg (37× in a row)
+- `23d2f206e938` **error** oembed: YouTube video is private or not embeddable — lIgt8-CygDs (37× in a row)
+- `3251c58a1b67` **error** oembed: YouTube video is private or not embeddable — boZnvNHqJBE (37× in a row)
+- `418ad364f4df` **error** oembed: YouTube video is private or not embeddable — jar-5yKZU9A (37× in a row)
+- `51e33a88fb9e` **error** oembed: YouTube video is private or not embeddable — acIxZR6DV6U (37× in a row)
+- `55514016e963` **error** oembed: YouTube video is private or not embeddable — iCgRb1rgdzA (37× in a row)
+- `5fb0b0c46648` **error** oembed: YouTube video is private or not embeddable — dqs8pGdp8EM (37× in a row)
+- `747e7c272b23` **error** oembed: YouTube video is private or not embeddable — dTQh9mqyrTM (37× in a row)
+- `7ce34e9a1813` **error** oembed: YouTube video is private or not embeddable — g3C8_cOKxXM (37× in a row)
+- `7d243ac50cd3` **error** linkrot: External link failing: ERR_TLS_CERT_ALTNAME_INVALID: fetch failed — https://www.abadiamontserrat.net/ (37× in a row)
+- `81da6e476e72` **error** oembed: YouTube video is private or not embeddable — _SNO8mZV8rc (37× in a row)
+- `827c5c3677cc` **error** oembed: YouTube video is private or not embeddable — gb6d26mdAEI (37× in a row)
 
 ## Uptime by probe (30 d)
 
