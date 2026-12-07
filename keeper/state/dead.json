@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:06:55Z",
+ "updated": "2026-12-07T14:19:17Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
@@ -237,12 +237,10 @@
  ],
  "urls": [
   "https://boudhanath.gov.np/en/pages/100/32859255/",
-  "https://bswa.org/location/dhammaloka-buddhist-centre/",
-  "https://bswa.org/location/dhammasara-nuns-monastery/",
-  "https://bswa.org/location/jhana-grove-meditation-retreat-centre/",
-  "https://maisondelinspir.org/",
+  "https://littlegidding.org.uk/",
+  "https://littlegidding.org.uk/contact/",
+  "https://littlegidding.org.uk/news/",
   "https://maisondelinspir.org/2024/04/2.1-retraites-et-journees-de-pleine-conscience.html",
-  "https://maisondelinspir.org/contact",
   "https://namgyalmonastery.org",
   "https://namgyalmonastery.org/contact/",
   "https://publications.efeo.fr/en/livres/840_tantric-studies",
