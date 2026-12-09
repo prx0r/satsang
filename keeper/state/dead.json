@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:42:47Z",
+ "updated": "2026-12-09T17:28:28Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
@@ -237,9 +237,6 @@
  ],
  "urls": [
   "https://boudhanath.gov.np/en/pages/100/32859255/",
-  "https://littlegidding.org.uk/",
-  "https://littlegidding.org.uk/contact/",
-  "https://littlegidding.org.uk/news/",
   "https://maisondelinspir.org/2024/04/2.1-retraites-et-journees-de-pleine-conscience.html",
   "https://namgyalmonastery.org",
   "https://namgyalmonastery.org/contact/",
