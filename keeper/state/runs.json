@@ -1,8 +1,8 @@
 {
  "bundle": {
-  "at": "2026-12-06T13:45:53Z",
+  "at": "2026-12-13T19:19:50Z",
   "cadence": "weekly",
-  "ms": 190,
+  "ms": 237,
   "failing": 0,
   "passed": 0,
   "checked": 2,
@@ -57,9 +57,9 @@
   "total": 2090
  },
  "links": {
-  "at": "2026-12-13T18:29:05Z",
-  "cadence": "daily",
-  "ms": 3428,
+  "at": "2026-12-13T19:19:54Z",
+  "cadence": "weekly",
+  "ms": 4078,
   "failing": 1,
   "passed": 382,
   "checked": 383,
@@ -78,35 +78,35 @@
   "total": 9777
  },
  "perf": {
-  "at": "2026-12-06T13:45:56Z",
+  "at": "2026-12-13T19:19:55Z",
   "cadence": "weekly",
-  "ms": 392,
+  "ms": 728,
   "failing": 0,
   "passed": 0,
   "checked": 5,
   "perf": {
    "/": {
-    "ttfb": 26,
+    "ttfb": 52,
     "weight": 763033,
     "assets": 2
    },
    "/topic/rebirth": {
-    "ttfb": 12,
+    "ttfb": 26,
     "weight": 764969,
     "assets": 2
    },
    "/person/ajahn-chah": {
-    "ttfb": 12,
+    "ttfb": 16,
     "weight": 764805,
     "assets": 2
    },
    "/place/amaravati": {
-    "ttfb": 17,
+    "ttfb": 38,
     "weight": 9165,
     "assets": 0
    },
    "/agents": {
-    "ttfb": 12,
+    "ttfb": 31,
     "weight": 12508,
     "assets": 0
    }
@@ -135,18 +135,18 @@
   "checked": 18
  },
  "sitemap": {
-  "at": "2026-12-13T17:38:28Z",
-  "cadence": "hourly",
-  "ms": 1167,
+  "at": "2026-12-13T19:20:28Z",
+  "cadence": "weekly",
+  "ms": 33007,
   "failing": 0,
-  "passed": 128,
-  "checked": 120,
+  "passed": 2272,
+  "checked": 2264,
   "total": 2264
  },
  "uptime": {
-  "at": "2026-12-13T17:38:28Z",
-  "cadence": "hourly",
-  "ms": 756,
+  "at": "2026-12-13T19:20:29Z",
+  "cadence": "weekly",
+  "ms": 802,
   "failing": 0,
   "passed": 12,
   "checked": 12

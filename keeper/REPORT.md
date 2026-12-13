@@ -1,6 +1,6 @@
 # Keeper report
 
-Updated 2026-12-13T18:35:27Z for https://tantrafiles.xyz. State branch: `keeper-state`. Agents: see keeper/AGENTS.md.
+Updated 2026-12-13T19:20:29Z for https://tantrafiles.xyz. State branch: `keeper-state`. Agents: see keeper/AGENTS.md.
 
 **Open findings:** 376 (error 138, warn 11, info 227). **Uptime (30 d):** 100%. **Down now:** nothing.
 **Dead:** 115 clips (115 videos), 22 external URLs. **Re-verify queue:** 499.
@@ -9,22 +9,22 @@ Updated 2026-12-13T18:35:27Z for https://tantrafiles.xyz. State branch: `keeper-
 
 | check | open | error | warn | info | last run | checked |
 |---|---:|---:|---:|---:|---|---:|
-| bundle | 0 | 0 | 0 | 0 | 2026-12-06T13:45:53Z | 2 |
+| bundle | 0 | 0 | 0 | 0 | 2026-12-13T19:19:50Z | 2 |
 | integrity | 6 | 0 | 0 | 6 | 2026-12-13T18:24:37Z | 2849 |
 | jsonld | 0 | 0 | 0 | 0 | 2026-12-13T18:24:38Z | 44 |
 | leaks | 0 | 0 | 0 | 0 | 2026-12-13T18:24:43Z | 1228 |
 | linkrot | 33 | 22 | 11 | 0 | 2026-12-13T18:29:01Z | 700 / 2090 |
-| links | 1 | 1 | 0 | 0 | 2026-12-13T18:29:05Z | 383 / 383 |
+| links | 1 | 1 | 0 | 0 | 2026-12-13T19:19:54Z | 383 / 383 |
 | oembed | 115 | 115 | 0 | 0 | 2026-12-13T18:35:27Z | 2500 / 9777 |
-| perf | 0 | 0 | 0 | 0 | 2026-12-06T13:45:56Z | 5 |
+| perf | 0 | 0 | 0 | 0 | 2026-12-13T19:19:55Z | 5 |
 | provenance | 221 | 0 | 0 | 221 | 2026-12-13T18:35:27Z | 2490 |
 | robots | 0 | 0 | 0 | 0 | 2026-12-13T18:35:27Z | 18 |
-| sitemap | 0 | 0 | 0 | 0 | 2026-12-13T17:38:28Z | 120 / 2264 |
-| uptime | 0 | 0 | 0 | 0 | 2026-12-13T17:38:28Z | 12 |
+| sitemap | 0 | 0 | 0 | 0 | 2026-12-13T19:20:28Z | 2264 / 2264 |
+| uptime | 0 | 0 | 0 | 0 | 2026-12-13T19:20:29Z | 12 |
 
 ## Top problems
 
-- `935fe75cc296` **error** links: Internal link broken: HTTP 404 — https://tantrafiles.xyz/favicon.svg (56× in a row)
+- `935fe75cc296` **error** links: Internal link broken: HTTP 404 — https://tantrafiles.xyz/favicon.svg (57× in a row)
 - `c8df15076389` **error** linkrot: External link failing: UND_ERR_CONNECT_TIMEOUT: fetch failed — https://maisondelinspir.org/2024/04/2.1-retraites-et-journees-de-pleine-conscience.html (53× in a row)
 - `95eb0ca067c1` **error** linkrot: External link failing: EAI_AGAIN: fetch failed — https://namgyalmonastery.org (51× in a row)
 - `a6593c26e706` **error** linkrot: External link failing: EAI_AGAIN: fetch failed — https://namgyalmonastery.org/contact/ (51× in a row)
@@ -54,26 +54,26 @@ Updated 2026-12-13T18:35:27Z for https://tantrafiles.xyz. State branch: `keeper-
 
 | probe | up % | avg ms | last |
 |---|---:|---:|---|
-| api-health | 100.0 | 154 | up 2026-12-13T17:38:28Z |
-| home | 100.0 | 24 | up 2026-12-13T17:38:28Z |
-| hub:/person/ajahn-chah | 100.0 | 20 | up 2026-12-13T17:38:28Z |
-| hub:/topic/rebirth | 100.0 | 22 | up 2026-12-13T17:38:28Z |
-| hub:/tradition/buddhism | 100.0 | 22 | up 2026-12-13T17:38:28Z |
-| llms.txt | 100.0 | 18 | up 2026-12-13T17:38:28Z |
-| mcp-initialize | 100.0 | 476 | up 2026-12-13T17:38:28Z |
-| mcp-tool-call | 100.0 | 43 | up 2026-12-13T17:38:28Z |
-| mcp-tools-list | 100.0 | 35 | up 2026-12-13T17:38:28Z |
-| openapi.json | 100.0 | 33 | up 2026-12-13T17:38:28Z |
-| sitemap | 100.0 | 22 | up 2026-12-13T17:38:28Z |
-| well-known-mcp | 100.0 | 19 | up 2026-12-13T17:38:28Z |
+| api-health | 100.0 | 154 | up 2026-12-13T19:20:28Z |
+| home | 100.0 | 24 | up 2026-12-13T19:20:28Z |
+| hub:/person/ajahn-chah | 100.0 | 20 | up 2026-12-13T19:20:28Z |
+| hub:/topic/rebirth | 100.0 | 22 | up 2026-12-13T19:20:28Z |
+| hub:/tradition/buddhism | 100.0 | 21 | up 2026-12-13T19:20:28Z |
+| llms.txt | 100.0 | 18 | up 2026-12-13T19:20:29Z |
+| mcp-initialize | 100.0 | 476 | up 2026-12-13T19:20:29Z |
+| mcp-tool-call | 100.0 | 43 | up 2026-12-13T19:20:29Z |
+| mcp-tools-list | 100.0 | 35 | up 2026-12-13T19:20:29Z |
+| openapi.json | 100.0 | 33 | up 2026-12-13T19:20:29Z |
+| sitemap | 100.0 | 22 | up 2026-12-13T19:20:29Z |
+| well-known-mcp | 100.0 | 19 | up 2026-12-13T19:20:29Z |
 
 ## Performance (key pages)
 
-- /: TTFB 26 ms, 0.76 MB (2 assets)
-- /topic/rebirth: TTFB 12 ms, 0.76 MB (2 assets)
-- /person/ajahn-chah: TTFB 12 ms, 0.76 MB (2 assets)
-- /place/amaravati: TTFB 17 ms, 0.01 MB (0 assets)
-- /agents: TTFB 12 ms, 0.01 MB (0 assets)
+- /: TTFB 52 ms, 0.76 MB (2 assets)
+- /topic/rebirth: TTFB 26 ms, 0.76 MB (2 assets)
+- /person/ajahn-chah: TTFB 16 ms, 0.76 MB (2 assets)
+- /place/amaravati: TTFB 38 ms, 0.01 MB (0 assets)
+- /agents: TTFB 31 ms, 0.01 MB (0 assets)
 
 ## Worker bundles
 
