@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:47:26Z",
+ "updated": "2026-12-17T10:37:50Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
@@ -242,9 +242,11 @@
   "https://namgyalmonastery.org/contact/",
   "https://publications.efeo.fr/en/livres/840_tantric-studies",
   "https://rava.dhamma.org",
+  "https://sridaladamaligawa.lk/",
   "https://www.abadiamontserrat.net/",
   "https://www.ammanealing.org/",
   "https://www.ammanealing.org/contact-us/",
+  "https://www.brockwood.org.uk",
   "https://www.english-heritage.org.uk/visit/places/mount-grace-priory-house-and-gardens/",
   "https://www.hindumandirglasgow.org/mandir-activities/hindi-classes/",
   "https://www.parmarth.org",
