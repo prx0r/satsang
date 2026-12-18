@@ -22,44 +22,44 @@
   }
  },
  "integrity": {
-  "at": "2026-12-17T10:29:46Z",
+  "at": "2026-12-18T10:01:27Z",
   "cadence": "daily",
-  "ms": 166,
+  "ms": 109,
   "failing": 7,
   "passed": 0,
   "checked": 2849
  },
  "jsonld": {
-  "at": "2026-12-17T10:29:46Z",
+  "at": "2026-12-18T10:01:29Z",
   "cadence": "daily",
-  "ms": 691,
+  "ms": 1260,
   "failing": 0,
   "passed": 45,
   "checked": 45
  },
  "leaks": {
-  "at": "2026-12-17T10:29:51Z",
+  "at": "2026-12-18T10:01:33Z",
   "cadence": "daily",
-  "ms": 4964,
+  "ms": 4529,
   "failing": 0,
   "passed": 0,
   "checked": 1228,
   "grams": 0
  },
  "linkrot": {
-  "at": "2026-12-17T10:31:24Z",
+  "at": "2026-12-18T10:02:42Z",
   "cadence": "daily",
-  "ms": 92764,
-  "failing": 24,
-  "passed": 654,
+  "ms": 68519,
+  "failing": 25,
+  "passed": 642,
   "checked": 700,
-  "unknown": 22,
+  "unknown": 33,
   "total": 2090
  },
  "links": {
-  "at": "2026-12-17T10:31:28Z",
+  "at": "2026-12-18T10:02:44Z",
   "cadence": "daily",
-  "ms": 3591,
+  "ms": 2708,
   "failing": 1,
   "passed": 382,
   "checked": 383,
@@ -67,9 +67,9 @@
   "pages": 48
  },
  "oembed": {
-  "at": "2026-12-17T10:37:50Z",
+  "at": "2026-12-18T10:09:07Z",
   "cadence": "daily",
-  "ms": 382071,
+  "ms": 382377,
   "failing": 115,
   "passed": 2385,
   "checked": 2500,
@@ -113,9 +113,9 @@
   }
  },
  "provenance": {
-  "at": "2026-12-17T10:37:50Z",
+  "at": "2026-12-18T10:09:07Z",
   "cadence": "daily",
-  "ms": 140,
+  "ms": 107,
   "failing": 221,
   "passed": 0,
   "checked": 2490,
@@ -127,9 +127,9 @@
   }
  },
  "robots": {
-  "at": "2026-12-17T10:37:50Z",
+  "at": "2026-12-18T10:09:07Z",
   "cadence": "daily",
-  "ms": 232,
+  "ms": 412,
   "failing": 0,
   "passed": 14,
   "checked": 18
