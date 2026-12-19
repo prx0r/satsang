@@ -1,54 +1,54 @@
 # Keeper report
 
-Updated 2026-12-19T07:53:10Z for https://tantrafiles.xyz. State branch: `keeper-state`. Agents: see keeper/AGENTS.md.
+Updated 2026-12-19T09:49:08Z for https://tantrafiles.xyz. State branch: `keeper-state`. Agents: see keeper/AGENTS.md.
 
-**Open findings:** 369 (error 132, warn 10, info 227). **Uptime (30 d):** 100%. **Down now:** nothing.
-**Dead:** 115 clips (115 videos), 16 external URLs. **Re-verify queue:** 499.
+**Open findings:** 368 (error 136, warn 5, info 227). **Uptime (30 d):** 100%. **Down now:** nothing.
+**Dead:** 115 clips (115 videos), 20 external URLs. **Re-verify queue:** 499.
 
 ## By check
 
 | check | open | error | warn | info | last run | checked |
 |---|---:|---:|---:|---:|---|---:|
 | bundle | 0 | 0 | 0 | 0 | 2026-12-13T19:19:50Z | 2 |
-| integrity | 6 | 0 | 0 | 6 | 2026-12-18T10:01:27Z | 2849 |
-| jsonld | 0 | 0 | 0 | 0 | 2026-12-18T10:01:29Z | 45 |
-| leaks | 0 | 0 | 0 | 0 | 2026-12-18T10:01:33Z | 1228 |
-| linkrot | 26 | 16 | 10 | 0 | 2026-12-18T10:02:42Z | 700 / 2090 |
-| links | 1 | 1 | 0 | 0 | 2026-12-18T10:02:44Z | 383 / 383 |
-| oembed | 115 | 115 | 0 | 0 | 2026-12-18T10:09:07Z | 2500 / 9777 |
+| integrity | 6 | 0 | 0 | 6 | 2026-12-19T09:37:25Z | 2849 |
+| jsonld | 0 | 0 | 0 | 0 | 2026-12-19T09:37:26Z | 45 |
+| leaks | 0 | 0 | 0 | 0 | 2026-12-19T09:37:31Z | 1228 |
+| linkrot | 25 | 20 | 5 | 0 | 2026-12-19T09:42:41Z | 700 / 2090 |
+| links | 1 | 1 | 0 | 0 | 2026-12-19T09:42:45Z | 383 / 383 |
+| oembed | 115 | 115 | 0 | 0 | 2026-12-19T09:49:07Z | 2500 / 9777 |
 | perf | 0 | 0 | 0 | 0 | 2026-12-13T19:19:55Z | 5 |
-| provenance | 221 | 0 | 0 | 221 | 2026-12-18T10:09:07Z | 2490 |
-| robots | 0 | 0 | 0 | 0 | 2026-12-18T10:09:07Z | 18 |
+| provenance | 221 | 0 | 0 | 221 | 2026-12-19T09:49:07Z | 2490 |
+| robots | 0 | 0 | 0 | 0 | 2026-12-19T09:49:08Z | 18 |
 | sitemap | 0 | 0 | 0 | 0 | 2026-12-19T07:53:09Z | 120 / 2264 |
 | uptime | 0 | 0 | 0 | 0 | 2026-12-19T07:53:10Z | 12 |
 
 ## Top problems
 
-- `935fe75cc296` **error** links: Internal link broken: HTTP 404 — https://tantrafiles.xyz/favicon.svg (62× in a row)
-- `95eb0ca067c1` **error** linkrot: External link failing: ENOTFOUND: fetch failed — https://namgyalmonastery.org (56× in a row)
-- `a6593c26e706` **error** linkrot: External link failing: ENOTFOUND: fetch failed — https://namgyalmonastery.org/contact/ (56× in a row)
-- `e8f8fee79110` **error** linkrot: External link failing: HTTP 503 — https://publications.efeo.fr/en/livres/840_tantric-studies (56× in a row)
-- `63df07ee2310` **error** oembed: YouTube video is private or not embeddable — V-KnyhNmBB8 (54× in a row)
-- `658479fff7de` **error** oembed: YouTube video is private or not embeddable — LlPLpEpl-Wc (54× in a row)
-- `8dbee8f2fee1` **error** oembed: YouTube video is private or not embeddable — PJUVYlR9V6I (54× in a row)
-- `d40a378198fc` **error** oembed: YouTube video is private or not embeddable — V7zBzS1vRE4 (54× in a row)
-- `df0d2637603b` **error** oembed: YouTube video is private or not embeddable — OI0JS0ojrF8 (54× in a row)
-- `165f629b9ea5` **error** oembed: YouTube video is private or not embeddable — kffSFvuQ9Lg (53× in a row)
-- `16fdef44f3b8` **error** oembed: YouTube video is private or not embeddable — fEIC_tfDCIM (53× in a row)
-- `208405d68232` **error** oembed: YouTube video is private or not embeddable — dy2A8pfI6dg (53× in a row)
-- `23d2f206e938` **error** oembed: YouTube video is private or not embeddable — lIgt8-CygDs (53× in a row)
-- `3251c58a1b67` **error** oembed: YouTube video is private or not embeddable — boZnvNHqJBE (53× in a row)
-- `418ad364f4df` **error** oembed: YouTube video is private or not embeddable — jar-5yKZU9A (53× in a row)
-- `51e33a88fb9e` **error** oembed: YouTube video is private or not embeddable — acIxZR6DV6U (53× in a row)
-- `55514016e963` **error** oembed: YouTube video is private or not embeddable — iCgRb1rgdzA (53× in a row)
-- `5fb0b0c46648` **error** oembed: YouTube video is private or not embeddable — dqs8pGdp8EM (53× in a row)
-- `747e7c272b23` **error** oembed: YouTube video is private or not embeddable — dTQh9mqyrTM (53× in a row)
-- `7ce34e9a1813` **error** oembed: YouTube video is private or not embeddable — g3C8_cOKxXM (53× in a row)
-- `7d243ac50cd3` **error** linkrot: External link failing: ERR_TLS_CERT_ALTNAME_INVALID: fetch failed — https://www.abadiamontserrat.net/ (53× in a row)
-- `81da6e476e72` **error** oembed: YouTube video is private or not embeddable — _SNO8mZV8rc (53× in a row)
-- `827c5c3677cc` **error** oembed: YouTube video is private or not embeddable — gb6d26mdAEI (53× in a row)
-- `8ebe0c0a194a` **error** oembed: YouTube video is private or not embeddable — jjzNQ9pEkPk (53× in a row)
-- `a261b57ae887` **error** oembed: YouTube video is private or not embeddable — bFk6cPkNh9g (53× in a row)
+- `935fe75cc296` **error** links: Internal link broken: HTTP 404 — https://tantrafiles.xyz/favicon.svg (63× in a row)
+- `95eb0ca067c1` **error** linkrot: External link failing: EAI_AGAIN: fetch failed — https://namgyalmonastery.org (57× in a row)
+- `a6593c26e706` **error** linkrot: External link failing: EAI_AGAIN: fetch failed — https://namgyalmonastery.org/contact/ (57× in a row)
+- `e8f8fee79110` **error** linkrot: External link failing: HTTP 503 — https://publications.efeo.fr/en/livres/840_tantric-studies (57× in a row)
+- `63df07ee2310` **error** oembed: YouTube video is private or not embeddable — V-KnyhNmBB8 (55× in a row)
+- `658479fff7de` **error** oembed: YouTube video is private or not embeddable — LlPLpEpl-Wc (55× in a row)
+- `8dbee8f2fee1` **error** oembed: YouTube video is private or not embeddable — PJUVYlR9V6I (55× in a row)
+- `d40a378198fc` **error** oembed: YouTube video is private or not embeddable — V7zBzS1vRE4 (55× in a row)
+- `df0d2637603b` **error** oembed: YouTube video is private or not embeddable — OI0JS0ojrF8 (55× in a row)
+- `165f629b9ea5` **error** oembed: YouTube video is private or not embeddable — kffSFvuQ9Lg (54× in a row)
+- `16fdef44f3b8` **error** oembed: YouTube video is private or not embeddable — fEIC_tfDCIM (54× in a row)
+- `208405d68232` **error** oembed: YouTube video is private or not embeddable — dy2A8pfI6dg (54× in a row)
+- `23d2f206e938` **error** oembed: YouTube video is private or not embeddable — lIgt8-CygDs (54× in a row)
+- `3251c58a1b67` **error** oembed: YouTube video is private or not embeddable — boZnvNHqJBE (54× in a row)
+- `418ad364f4df` **error** oembed: YouTube video is private or not embeddable — jar-5yKZU9A (54× in a row)
+- `51e33a88fb9e` **error** oembed: YouTube video is private or not embeddable — acIxZR6DV6U (54× in a row)
+- `55514016e963` **error** oembed: YouTube video is private or not embeddable — iCgRb1rgdzA (54× in a row)
+- `5fb0b0c46648` **error** oembed: YouTube video is private or not embeddable — dqs8pGdp8EM (54× in a row)
+- `747e7c272b23` **error** oembed: YouTube video is private or not embeddable — dTQh9mqyrTM (54× in a row)
+- `7ce34e9a1813` **error** oembed: YouTube video is private or not embeddable — g3C8_cOKxXM (54× in a row)
+- `7d243ac50cd3` **error** linkrot: External link failing: ERR_TLS_CERT_ALTNAME_INVALID: fetch failed — https://www.abadiamontserrat.net/ (54× in a row)
+- `81da6e476e72` **error** oembed: YouTube video is private or not embeddable — _SNO8mZV8rc (54× in a row)
+- `827c5c3677cc` **error** oembed: YouTube video is private or not embeddable — gb6d26mdAEI (54× in a row)
+- `8ebe0c0a194a` **error** oembed: YouTube video is private or not embeddable — jjzNQ9pEkPk (54× in a row)
+- `a261b57ae887` **error** oembed: YouTube video is private or not embeddable — bFk6cPkNh9g (54× in a row)
 
 ## Uptime by probe (30 d)
 
