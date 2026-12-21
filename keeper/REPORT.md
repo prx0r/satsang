@@ -1,6 +1,6 @@
 # Keeper report
 
-Updated 2026-12-20T22:22:15Z for https://tantrafiles.xyz. State branch: `keeper-state`. Agents: see keeper/AGENTS.md.
+Updated 2026-12-21T02:01:36Z for https://tantrafiles.xyz. State branch: `keeper-state`. Agents: see keeper/AGENTS.md.
 
 **Open findings:** 377 (error 133, warn 17, info 227). **Uptime (30 d):** 100%. **Down now:** nothing.
 **Dead:** 115 clips (115 videos), 17 external URLs. **Re-verify queue:** 499.
@@ -19,8 +19,8 @@ Updated 2026-12-20T22:22:15Z for https://tantrafiles.xyz. State branch: `keeper-
 | perf | 0 | 0 | 0 | 0 | 2026-12-20T10:16:19Z | 5 |
 | provenance | 221 | 0 | 0 | 221 | 2026-12-20T09:51:26Z | 2490 |
 | robots | 0 | 0 | 0 | 0 | 2026-12-20T09:51:26Z | 18 |
-| sitemap | 0 | 0 | 0 | 0 | 2026-12-20T22:22:13Z | 120 / 2264 |
-| uptime | 0 | 0 | 0 | 0 | 2026-12-20T22:22:14Z | 12 |
+| sitemap | 0 | 0 | 0 | 0 | 2026-12-21T02:01:34Z | 120 / 2264 |
+| uptime | 0 | 0 | 0 | 0 | 2026-12-21T02:01:35Z | 12 |
 
 ## Top problems
 
@@ -54,18 +54,18 @@ Updated 2026-12-20T22:22:15Z for https://tantrafiles.xyz. State branch: `keeper-
 
 | probe | up % | avg ms | last |
 |---|---:|---:|---|
-| api-health | 100.0 | 141 | up 2026-12-20T22:22:13Z |
-| home | 100.0 | 22 | up 2026-12-20T22:22:13Z |
-| hub:/person/ajahn-chah | 100.0 | 18 | up 2026-12-20T22:22:13Z |
-| hub:/topic/rebirth | 100.0 | 20 | up 2026-12-20T22:22:13Z |
-| hub:/tradition/buddhism | 100.0 | 19 | up 2026-12-20T22:22:13Z |
-| llms.txt | 100.0 | 15 | up 2026-12-20T22:22:14Z |
-| mcp-initialize | 100.0 | 465 | up 2026-12-20T22:22:14Z |
-| mcp-tool-call | 100.0 | 38 | up 2026-12-20T22:22:14Z |
-| mcp-tools-list | 100.0 | 32 | up 2026-12-20T22:22:14Z |
-| openapi.json | 100.0 | 30 | up 2026-12-20T22:22:14Z |
-| sitemap | 100.0 | 18 | up 2026-12-20T22:22:14Z |
-| well-known-mcp | 100.0 | 18 | up 2026-12-20T22:22:14Z |
+| api-health | 100.0 | 141 | up 2026-12-21T02:01:34Z |
+| home | 100.0 | 22 | up 2026-12-21T02:01:34Z |
+| hub:/person/ajahn-chah | 100.0 | 18 | up 2026-12-21T02:01:34Z |
+| hub:/topic/rebirth | 100.0 | 20 | up 2026-12-21T02:01:34Z |
+| hub:/tradition/buddhism | 100.0 | 19 | up 2026-12-21T02:01:34Z |
+| llms.txt | 100.0 | 16 | up 2026-12-21T02:01:35Z |
+| mcp-initialize | 100.0 | 469 | up 2026-12-21T02:01:35Z |
+| mcp-tool-call | 100.0 | 37 | up 2026-12-21T02:01:35Z |
+| mcp-tools-list | 100.0 | 32 | up 2026-12-21T02:01:35Z |
+| openapi.json | 100.0 | 30 | up 2026-12-21T02:01:35Z |
+| sitemap | 100.0 | 18 | up 2026-12-21T02:01:35Z |
+| well-known-mcp | 100.0 | 18 | up 2026-12-21T02:01:35Z |
 
 ## Performance (key pages)
 
