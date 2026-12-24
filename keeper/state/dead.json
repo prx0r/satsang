@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:20:01Z",
+ "updated": "2026-12-24T11:01:47Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
@@ -71,6 +71,7 @@
   "WlS065nxKfY",
   "YJCQDGDwrT8",
   "YN3KzoTKT6A",
+  "YOj8OSDTqDo",
   "YPVh6AXVri8",
   "ZX0uao1EOeE",
   "_SNO8mZV8rc",
@@ -188,6 +189,7 @@
   "WlS065nxKfY",
   "YJCQDGDwrT8",
   "YN3KzoTKT6A",
+  "YOj8OSDTqDo",
   "YPVh6AXVri8",
   "ZX0uao1EOeE",
   "_SNO8mZV8rc",
@@ -238,6 +240,8 @@
  "urls": [
   "https://drikung.org/dki-contact/",
   "https://drikung.org/drikung-kagyu-in-india/",
+  "https://maisondelinspir.org/2024/04/2.1-retraites-et-journees-de-pleine-conscience.html",
+  "https://maisondelinspir.org/contact",
   "https://namgyalmonastery.org",
   "https://namgyalmonastery.org/contact/",
   "https://niranjana.dhamma.org",
