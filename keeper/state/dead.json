@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:56:23Z",
+ "updated": "2026-12-26T10:42:43Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
@@ -115,6 +115,7 @@
   "x0pLczfBbvg",
   "xjBrwDH2TVA",
   "xtN7qu4FcHg",
+  "y0ip_CN4vF4",
   "yGH3jsB-8zs",
   "z_s6R8r3yC4",
   "zsb1fjAgAGY",
@@ -234,6 +235,7 @@
   "x0pLczfBbvg",
   "xjBrwDH2TVA",
   "xtN7qu4FcHg",
+  "y0ip_CN4vF4",
   "yGH3jsB-8zs",
   "z_s6R8r3yC4",
   "zsb1fjAgAGY",
@@ -245,8 +247,7 @@
   "https://bswa.org/location/dhammasara-nuns-monastery/",
   "https://bswa.org/location/jhana-grove-meditation-retreat-centre/",
   "https://dokumen.pub/download/the-taming-of-the-demons-violence-and-liberation-in-tibetan-buddhism-9780300153958.html",
-  "https://drikung.org/dki-contact/",
-  "https://drikung.org/drikung-kagyu-in-india/",
+  "https://maisondelinspir.org/",
   "https://maisondelinspir.org/2024/04/2.1-retraites-et-journees-de-pleine-conscience.html",
   "https://maisondelinspir.org/contact",
   "https://namgyalmonastery.org",
