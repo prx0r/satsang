@@ -135,18 +135,18 @@
   "checked": 18
  },
  "sitemap": {
-  "at": "2026-12-27T00:45:58Z",
+  "at": "2026-12-27T07:12:44Z",
   "cadence": "hourly",
-  "ms": 4323,
+  "ms": 3960,
   "failing": 0,
   "passed": 128,
   "checked": 120,
   "total": 2264
  },
  "uptime": {
-  "at": "2026-12-27T00:45:59Z",
+  "at": "2026-12-27T07:12:44Z",
   "cadence": "hourly",
-  "ms": 896,
+  "ms": 600,
   "failing": 0,
   "passed": 12,
   "checked": 12
