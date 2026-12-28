@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:28:29Z",
+ "updated": "2026-12-28T12:35:06Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
@@ -69,6 +69,7 @@
   "UDVjgGQE2Vk",
   "V-KnyhNmBB8",
   "V7zBzS1vRE4",
+  "Ve68dbw8N_c",
   "WlS065nxKfY",
   "YJCQDGDwrT8",
   "YN3KzoTKT6A",
@@ -190,6 +191,7 @@
   "UDVjgGQE2Vk",
   "V-KnyhNmBB8",
   "V7zBzS1vRE4",
+  "Ve68dbw8N_c",
   "WlS065nxKfY",
   "YJCQDGDwrT8",
   "YN3KzoTKT6A",
@@ -267,6 +269,7 @@
   "https://www.sojiji.jp",
   "https://www.solesmes.com/",
   "https://www.solesmes.com/contacts",
+  "https://www.sudoc.fr/041424565",
   "https://www.taize.fr/en/registration-lodz",
   "https://www.tongdosa.or.kr/"
  ]
