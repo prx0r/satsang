@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:52:23Z",
+ "updated": "2026-12-31T11:43:43Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
@@ -246,6 +246,7 @@
   "zv0qgP4hQkw"
  ],
  "urls": [
+  "https://amorc.org.uk/contact",
   "https://dokumen.pub/download/the-taming-of-the-demons-violence-and-liberation-in-tibetan-buddhism-9780300153958.html",
   "https://maisondelinspir.org/",
   "https://maisondelinspir.org/2024/04/2.1-retraites-et-journees-de-pleine-conscience.html",
@@ -266,7 +267,6 @@
   "https://www.sojiji.jp",
   "https://www.solesmes.com/",
   "https://www.solesmes.com/contacts",
-  "https://www.sudoc.fr/041424565",
   "https://www.taize.fr/en/registration-lodz",
   "https://www.tongdosa.or.kr/"
  ]
