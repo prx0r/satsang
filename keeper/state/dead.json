@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:16:57Z",
+ "updated": "2027-01-01T11:56:23Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
@@ -60,6 +60,7 @@
   "QoM0_ZfCuYA",
   "QvoQVnEbrdU",
   "RKmESPen2xo",
+  "RyVPv0HCpOA",
   "S65G0AT-TqQ",
   "SR1BZ8Ic_sM",
   "SXuRxeezQSI",
@@ -182,6 +183,7 @@
   "QoM0_ZfCuYA",
   "QvoQVnEbrdU",
   "RKmESPen2xo",
+  "RyVPv0HCpOA",
   "S65G0AT-TqQ",
   "SR1BZ8Ic_sM",
   "SXuRxeezQSI",
@@ -246,8 +248,10 @@
   "zv0qgP4hQkw"
  ],
  "urls": [
-  "https://amorc.org.uk/contact",
   "https://dokumen.pub/download/the-taming-of-the-demons-violence-and-liberation-in-tibetan-buddhism-9780300153958.html",
+  "https://gharibnawaz.minorityaffairs.gov.in/",
+  "https://gharibnawaz.minorityaffairs.gov.in/contactus",
+  "https://gharibnawaz.minorityaffairs.gov.in/login",
   "https://maisondelinspir.org/",
   "https://maisondelinspir.org/2024/04/2.1-retraites-et-journees-de-pleine-conscience.html",
   "https://namgyalmonastery.org",
