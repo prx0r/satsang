@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:29:12Z",
+ "updated": "2027-01-02T10:56:08Z",
  "rule": "dead after 3 consecutive failing runs; 403/429 count as unknown, never dead",
  "clips": [
   "-Lt6njnECAM",
@@ -252,7 +252,6 @@
   "https://gharibnawaz.minorityaffairs.gov.in/",
   "https://gharibnawaz.minorityaffairs.gov.in/contactus",
   "https://gharibnawaz.minorityaffairs.gov.in/login",
-  "https://maisondelinspir.org/",
   "https://maisondelinspir.org/2024/04/2.1-retraites-et-journees-de-pleine-conscience.html",
   "https://namgyalmonastery.org",
   "https://namgyalmonastery.org/contact/",
